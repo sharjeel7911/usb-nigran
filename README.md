@@ -23,7 +23,7 @@ uv sync
 ### 3. Run the Monitoring System
 Start the USB monitor:
 ```bash
-uv run python monitor/main.py
+uv run python src/main.py
 ```
 1. Read the consent screen and type `YES` to start monitoring.
 2. Plug in or unplug your USB storage drives to see live detection.
@@ -32,7 +32,7 @@ uv run python monitor/main.py
 ### 4. Run Stage 8 Data Integrity / Tamper Demo
 Demonstrate that modifying a single byte in the log invalidates its cryptographic SHA-256 checksum:
 ```bash
-uv run python monitor/main.py --demo-tamper
+uv run python src/main.py --demo-tamper
 ```
 
 ---

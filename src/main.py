@@ -11,11 +11,11 @@ import time
 # Add parent directory to path
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from monitor.activity_logger import ActivityLogger
-from monitor.consent_manager import ConsentManager
-from monitor.integrity_manager import IntegrityManager
-from monitor.ui import UserInterface
-from monitor.usb_monitor import UsbMonitor
+from src.activity_logger import ActivityLogger
+from src.consent_manager import ConsentManager
+from src.integrity_manager import IntegrityManager
+from src.ui import UserInterface
+from src.usb_monitor import UsbMonitor
 
 
 class USBMonitorApp:

@@ -4,7 +4,7 @@ An educational defensive cybersecurity tool developed in Python to safely monito
 
 ---
 
-## 🚀 Quickstart with `uv`
+##  Quickstart with `uv`
 
 This project uses [`uv`](https://docs.astral.sh/uv/) for Python packaging and virtual environment management.
 

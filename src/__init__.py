@@ -1,4 +1,4 @@
 """USB Activity Monitoring System - Package initialization"""
 
 __version__ = "1.0.0"
-__author__ = "sharjeel"
+__author__ = "sharjeel" 

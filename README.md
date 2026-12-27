@@ -18,7 +18,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 Install the project dependencies and sync the virtual environment:
 ```bash
 uv sync
-```
+``` 
 
 ### 3. Run the Monitoring System
 Start the USB monitor:

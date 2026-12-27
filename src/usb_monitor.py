@@ -6,7 +6,7 @@ import platform
 import sys
 import threading
 
-
+ 
 class UsbMonitor:
     """Monitors USB device connection/disconnection events."""
 

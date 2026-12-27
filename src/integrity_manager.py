@@ -2,7 +2,7 @@
 Integrity Manager - Calculates and verifies SHA-256 hashes for data integrity
 """
 
-import hashlib
+import hashlib 
 import json
 import os
 from pathlib import Path

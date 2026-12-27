@@ -2,7 +2,7 @@
 Activity Logger - Records USB events to JSON log file
 """
 
-import json
+import json 
 import os
 from datetime import datetime
 from pathlib import Path

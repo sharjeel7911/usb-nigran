@@ -4,7 +4,7 @@ Educational Cybersecurity Project
 """
 
 import os
-import signal
+import signal 
 import sys
 import time
 

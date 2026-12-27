@@ -2,7 +2,7 @@
 Consent Manager - Handles user authorization before monitoring starts
 """
 
-import json
+import json 
 import os
 from pathlib import Path
 
